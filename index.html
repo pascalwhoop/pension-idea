@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The European Generations Fund</title>
+<link href="https://fonts.googleapis.com/css2?family=Freight+Text+Pro:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --text: #1a1a1a;
+    --text-light: #4a4a4a;
+    --accent: #1a3a5c;
+    --bg: #faf9f6;
+    --bg-table: #f3f1ec;
+    --border: #d4d0c8;
+    --max-w: 640px;
+  }
+
+  html {
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.7;
+    padding: 4rem 1.5rem 3rem;
+  }
+
+  .page {
+    max-width: var(--max-w);
+    margin: 0 auto;
+  }
+
+  /* --- Header --- */
+  .kicker {
+    font-family: 'DM Sans', Helvetica, sans-serif;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin-bottom: 0.6rem;
+  }
+
+  h1 {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 2.4rem;
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+  }
+
+  .subtitle {
+    font-size: 1.15rem;
+    font-style: italic;
+    color: var(--text-light);
+    line-height: 1.5;
+    margin-bottom: 2rem;
+  }
+
+  .rule {
+    border: none;
+    border-top: 1.5px solid var(--border);
+    margin: 0 0 2rem 0;
+  }
+
+  /* --- Body text --- */
+  p {
+    margin-bottom: 1.15rem;
+    font-size: 1rem;
+    hyphens: auto;
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  .lead {
+    font-size: 1.12rem;
+    line-height: 1.75;
+  }
+
+  /* --- Section headings --- */
+  h2 {
+    font-family: 'DM Sans', Helvetica, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin: 2.2rem 0 0.8rem 0;
+  }
+
+  /* --- Table --- */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2rem 0 1.5rem 0;
+    font-size: 0.88rem;
+    font-family: 'DM Sans', Helvetica, sans-serif;
+  }
+
+  .data-table th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1.5px solid var(--border);
+  }
+
+  .data-table th:not(:first-child),
+  .data-table td:not(:first-child) {
+    text-align: right;
+  }
+
+  .data-table td {
+    padding: 0.45rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .data-table tr:last-child td {
+    border-bottom: 1.5px solid var(--border);
+    font-weight: 500;
+  }
+
+  .data-table tr:nth-child(even) td {
+    background: var(--bg-table);
+  }
+
+  /* --- Callout --- */
+  .callout {
+    border-left: 2.5px solid var(--accent);
+    padding: 0.1rem 0 0.1rem 1.2rem;
+    margin: 1.8rem 0;
+  }
+
+  .callout p {
+    font-size: 1.05rem;
+    font-style: italic;
+    color: var(--accent);
+    margin-bottom: 0;
+    line-height: 1.65;
+  }
+
+  /* --- Footer --- */
+  .footer-rule {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2.5rem 0 1.2rem 0;
+  }
+
+  .footer {
+    font-family: 'DM Sans', Helvetica, sans-serif;
+    font-size: 0.72rem;
+    color: var(--text-light);
+    line-height: 1.7;
+  }
+
+  .footer a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .footer a:hover {
+    border-color: var(--accent);
+  }
+
+  /* --- Print --- */
+  @media print {
+    body { padding: 0; font-size: 11pt; }
+    .page { max-width: 100%; }
+  }
+
+  @media (max-width: 520px) {
+    html { font-size: 16px; }
+    h1 { font-size: 1.9rem; }
+    body { padding: 2.5rem 1.2rem 2rem; }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <p class="kicker">Policy concept &middot; March 2026</p>
+  <h1>The European Generations Fund</h1>
+  <p class="subtitle">Bridging Europe's pension gap through inherited wealth</p>
+  <hr class="rule">
+
+  <p class="lead">By 2050, the EU will have 1.8 working-age adults for every retiree — down from 2.8 today. Current pension systems were built for a ratio of 4:1. The EU already spends nearly €2 trillion per year on pensions, and that figure is rising. Official projections assume steep benefit cuts to contain costs; without those cuts, the additional funding gap runs to hundreds of billions per year. Europe needs a new source of capital, and it is already sitting in the balance sheets of its wealthiest households.</p>
+
+  <h2>The asset</h2>
+  <p>European households hold €61 trillion in net wealth. The largest intergenerational transfer in modern history is underway as baby boomers age: inheritance flows now exceed 10–15% of national income across France, Germany, and Italy — roughly <strong>€1.5–2.4 trillion per year</strong> across the EU. Most of it passes lightly taxed or untaxed. Eight member states have no inheritance tax at all.</p>
+
+  <h2>The mechanism</h2>
+  <p>Heirs of estates exceeding €5 million transfer a percentage — say 20–30% of the amount above the threshold — not as cash, but as a <strong>passive equity stake</strong> to the European Generations Fund. No forced sales. No liquidation events. The family retains operational control. The fund holds silently, like a minority investor with no governance rights, collecting its share of dividends and value appreciation.</p>
+
+  <p>For publicly traded assets, the transfer is trivial. For private companies and real estate, the fund accepts a silent partnership stake or equivalent instrument — structures that already exist in European corporate law.</p>
+
+  <p>The €5 million floor means this touches only the top 1–2% of estates. The median household, the family home, the small savings account — none of it is affected.</p>
+
+  <h2>The alignment</h2>
+  <p>An EU-wide exit tax ensures the mechanism holds. Anyone who emigrates from the EU with assets above €5 million crystallises the same percentage — but <strong>in cash, immediately</strong>. Staying is always the better deal. The equity transfer at death is the gentle option; the exit tax is the alternative. This inverts the usual capital flight dynamic: instead of wealthy families leaving to avoid tax, the structure makes staying strictly preferable.</p>
+
+  <h2>The math</h2>
+  <p>Conservatively, taxable inheritance flows from estates above €5M amount to €375–700 billion per year across the EU. At a 25% equity transfer rate:</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Year</th>
+        <th>Cumulative inflows</th>
+        <th>Fund value (5% return)</th>
+        <th>Annual income</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>5</td>
+        <td>€500–750B</td>
+        <td>€600–900B</td>
+        <td>€30–45B</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>€1.0–1.5T</td>
+        <td>€1.5–2.2T</td>
+        <td>€75–110B</td>
+      </tr>
+      <tr>
+        <td>20</td>
+        <td>€2.0–3.0T</td>
+        <td>€4–7T</td>
+        <td>€200–350B</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>For context: the EU currently spends €1.97 trillion per year on pensions. The Commission's baseline projections assume the average pension benefit will fall from 43% to 36% of the average wage by 2070 — a politically explosive cut. If benefits are instead maintained at current levels, the additional cost runs to 1–2 percentage points of GDP, or roughly <strong>€180–360 billion per year</strong> by mid-century. At the twenty-year mark, the fund's annual income of €200–350 billion begins to match that gap.</p>
+
+  <p>Norway built a $1.9 trillion fund from oil revenues alone, serving 5.5 million people. An inheritance-funded EU vehicle, serving 450 million, would join it among the largest sovereign wealth funds in the world within a decade — and its inflows would dwarf those of any resource-based fund, because Europe's inheritance flows are structurally larger and growing.</p>
+
+  <h2>Why it works</h2>
+
+  <p><strong>Equity, not cash.</strong> Traditional inheritance taxes force asset sales to pay the bill — destroying family businesses, triggering fire sales, creating political opposition. The equity transfer solves this entirely. Nothing is sold. Nothing changes hands operationally. The fund simply becomes a silent co-owner of wealth that society helped create.</p>
+
+  <p><strong>EU-wide, not national.</strong> Single-country inheritance taxes fail because wealthy families relocate one border over. An EU-wide mechanism with an exit tax means leaving the entire single market — a far harder decision. Enhanced cooperation among willing states (minimum nine) could launch the fund; others join as the model proves itself.</p>
+
+  <p><strong>Pensions, not redistribution.</strong> Revenue flows to a sovereign wealth fund with a clear mandate: supplement pension systems as dependency ratios deteriorate. This is not about taking from the rich to give to the poor. It's about ensuring the generation that built Europe's wealth also funds the retirement of those who sustained it. The fund operates like Norway's — transparent, professionally managed, constitutionally ring-fenced.</p>
+
+  <div class="callout">
+    <p>The timing is structural: the baby boomer wealth transfer peaks in the 2030s–2040s, precisely when the pension burden hits hardest. The demographic problem contains its own solution.</p>
+  </div>
+
+  <h2>The invitation</h2>
+  <p>This concept needs rigorous economic modelling, legal analysis, and stress-testing by people who build fiscal policy for a living. What it offers is a <strong>novel mechanism</strong> — the equity transfer — that resolves the three objections that have killed every previous inheritance tax proposal: liquidity (no forced sales), capital flight (exit tax alignment), and political framing (pensions, not redistribution).</p>
+
+  <p>Europe's pension arithmetic is not a future problem. It is a present one. The capital to address it exists. The question is whether we design a structure worthy of deploying it.</p>
+
+  <hr class="footer-rule">
+  <div class="footer">
+    <p>Pascal Brokmeier &middot; Amsterdam<br>
+    For questions, collaboration, or to challenge the idea: <a href="mailto:ideas@pascalbrokmeier.de">ideas@pascalbrokmeier.de</a></p>
+  </div>
+
+</article>
+</body>
+</html>
